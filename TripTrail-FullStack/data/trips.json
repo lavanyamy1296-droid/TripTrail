@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "name": "Coastal Karnataka Escape",
+    "destination": "Gokarna, Karnataka",
+    "startDate": "2027-01-12",
+    "endDate": "2027-01-15",
+    "budget": 12000,
+    "spent": 4500,
+    "notes": "Beach sunsets and local food.",
+    "activities": [
+      {
+        "title": "Kudle Beach sunset",
+        "day": "Day 1",
+        "cost": 300
+      }
+    ],
+    "packing": [
+      {
+        "id": 1,
+        "text": "Sunscreen",
+        "done": false
+      },
+      {
+        "id": 2,
+        "text": "Power bank",
+        "done": true
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Weekend in Mysuru",
+    "destination": "Mysuru, Karnataka",
+    "startDate": "2027-02-06",
+    "endDate": "2027-02-07",
+    "budget": 6000,
+    "spent": 1800,
+    "notes": "Palaces and gardens.",
+    "activities": [],
+    "packing": []
+  }
+]
